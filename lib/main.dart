@@ -1,11 +1,15 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'smoking_provider.dart';
+import 'screens/records_screen.dart';
+import 'screens/settings_screen.dart';
 
 import 'screens/home_screen.dart';
 import 'screens/plan_screen.dart';
 import 'screens/trends_screen.dart';
 
 void main() {
-  runApp(const GeumyeonFitApp());
+  runApp(ChangeNotifierProvider(create: (_) => SmokingProvider(), child: const GeumyeonFitApp()));
 }
 
 class GeumyeonFitApp extends StatelessWidget {
@@ -48,8 +52,10 @@ class _AppShellState extends State<AppShell> {
 
   static const _screens = [
     HomeScreen(),
+    RecordsScreen(),
     TrendsScreen(),
     PlanScreen(),
+    SettingsScreen(),
   ];
 
   @override
@@ -67,6 +73,7 @@ class _AppShellState extends State<AppShell> {
             selectedIcon: Icon(Icons.home),
             label: '오늘',
           ),
+          NavigationDestination(icon: Icon(Icons.list_alt), label: '기록'),
           NavigationDestination(
             icon: Icon(Icons.insights_outlined),
             selectedIcon: Icon(Icons.insights),
@@ -75,8 +82,9 @@ class _AppShellState extends State<AppShell> {
           NavigationDestination(
             icon: Icon(Icons.flag_outlined),
             selectedIcon: Icon(Icons.flag),
-            label: '감량 계획',
+            label: '계획',
           ),
+          NavigationDestination(icon: Icon(Icons.settings_outlined), label: '설정'),
         ],
       ),
     );

@@ -1,11 +1,73 @@
 {
   "records": [
-    {"id": 1, "date": "2026-10-22", "count": 10, "target": 10, "note": "목표와 동일"},
-    {"id": 2, "date": "2026-10-23", "count": 9, "target": 10, "note": "1개비 감소"},
-    {"id": 3, "date": "2026-10-24", "count": 8, "target": 9, "note": "저녁 흡연 감소"},
-    {"id": 4, "date": "2026-10-25", "count": 8, "target": 9, "note": "목표 범위 유지"},
-    {"id": 5, "date": "2026-10-26", "count": 7, "target": 8, "note": "감량 지속"},
-    {"id": 6, "date": "2026-10-27", "count": 6, "target": 8, "note": "최근 최저 기록"},
-    {"id": 7, "date": "2026-10-28", "count": 7, "target": 8, "note": "현재 기록"}
+    {
+      "id": 1,
+      "date": "2026-10-22",
+      "count": 10,
+      "target": 10,
+      "note": "목표와 동일"
+    },
+    {
+      "id": 2,
+      "date": "2026-10-23",
+      "count": 9,
+      "target": 10,
+      "note": "1개비 감소"
+    },
+    {
+      "id": 3,
+      "date": "2026-10-24",
+      "count": 8,
+      "target": 9,
+      "note": "저녁 흡연 감소"
+    },
+    {
+      "id": 4,
+      "date": "2026-10-25",
+      "count": 8,
+      "target": 9,
+      "note": "목표 범위 유지"
+    },
+    {
+      "id": 5,
+      "date": "2026-10-26",
+      "count": 7,
+      "target": 8,
+      "note": "감량 지속"
+    },
+    {
+      "id": 6,
+      "date": "2026-10-27",
+      "count": 6,
+      "target": 8,
+      "note": "최근 최저 기록"
+    },
+    {
+      "id": 7,
+      "date": "2026-10-28",
+      "count": 7,
+      "target": 8,
+      "note": "현재 기록"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 1,
+      "target": 10,
+      "note": "빠른 기록",
+      "id": 8
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "target": 10,
+      "note": "",
+      "id": 9
+    }
+  ],
+  "settings": [
+    {
+      "id": 1,
+      "target": 20
+    }
   ]
 }

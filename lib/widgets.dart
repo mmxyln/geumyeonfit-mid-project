@@ -97,3 +97,37 @@ class PTag extends StatelessWidget {
     );
   }
 }
+
+class PageBody extends StatelessWidget {
+  const PageBody({super.key, required this.title, required this.subtitle, required this.children});
+  final String title, subtitle;
+  final List<Widget> children;
+  @override
+  Widget build(BuildContext context) => SafeArea(child: ListView(
+    padding: const EdgeInsets.all(20), children: [Center(child: ConstrainedBox(
+      constraints: const BoxConstraints(maxWidth: 900), child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Text(title, style: Theme.of(context).textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.w900)),
+        const SizedBox(height: 4), Text(subtitle), const SizedBox(height: 20),
+        for (final child in children) ...[child, const SizedBox(height: 14)],
+      ]),
+    ))],
+  ));
+}
+
+class ContentCard extends StatelessWidget {
+  const ContentCard({super.key, required this.children});
+  final List<Widget> children;
+  @override
+  Widget build(BuildContext context) => Card(child: Padding(padding: const EdgeInsets.all(20), child: Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch, children: [for (final child in children) ...[child, const SizedBox(height: 10)]],
+  )));
+}
+
+Future<void> runAction(BuildContext context, Future<void> Function() action, String message) async {
+  try {
+    await action();
+    if (context.mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(message)));
+  } catch (e) {
+    if (context.mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('처리 실패: $e. 서버를 확인한 뒤 새로고침하세요.')));
+  }
+}

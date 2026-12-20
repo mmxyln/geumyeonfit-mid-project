@@ -1,19 +1,8 @@
-# GAI3008 Mid Project Guardrails
-
-## MUST
-- Flutter UI only
-- NavigationBar / BottomSheet / Dialog UI flow
-- local json-server GET
-- Loading / Error / Empty / Data states
-- adaptive layout by window width
-- local setState only for display changes
-- screen names and element names must match planning documents
-
-## MUST NOT
-- POST / PUT / PATCH / DELETE
-- real login, payment, membership
-- persistent storage
-- Provider, Riverpod, Bloc
-- real recommendation algorithm
-- paid external API
-- real personal data
+# GAI3008 기말 프로젝트 규칙
+- 중간 프로젝트 금연핏의 목적과 UI 테마를 유지한다.
+- Flutter/Dart, Provider, json-server를 사용한다. Firebase와 유료 API는 사용하지 않는다.
+- 서버 주소는 API_BASE로 주입한다. 비밀 키와 실제 민감 데이터를 저장소에 넣지 않는다.
+- 오류와 빈 상태를 구분한다. 입력 검증과 동작 줄이기를 반영한다.
+- 한 기능씩 검증하고 실제 결과만 기록한다. 모든 커밋은 학생 본인의 Git 신원으로 남긴다.
+- AI 사용과 수정, 검증 결과를 docs/prompt-log.md에 기록한다.
+- 최종 태그 v2.0은 성공한 빌드 커밋에만 부여한다.

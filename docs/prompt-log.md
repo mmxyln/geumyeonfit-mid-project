@@ -13,3 +13,10 @@
 - AI 산출물: 기존 ZIP을 바탕으로 5개 화면, Provider 상태관리, 서버 CRUD 및 목표 저장, Form 검증, FutureBuilder, 애니메이션/Reduce Motion, 테스트 3개, README/AGENTS 및 설계 문서 초안 작성.
 - 결정: 유료 AI, Firebase, 로그인은 제외. 실제 7일 기록의 평균을 사용하며 미기록 날짜는 0개비와 구분. 기존 10월 샘플 기록은 보존.
 - 검증 상태: 코드 및 구성 파일을 작성했으나 이 환경에는 Flutter SDK와 Android 실기기가 없어 빌드/실행/측정은 미완료. 학생이 로컬 환경에서 검증 후 실제 수정과 결과를 기록한다.
+
+## 기말 프로젝트 실행 검증 — 2026-12-21
+- 도구: ChatGPT
+- 요청: Web 테스트 및 빌드 결과 확인, Samsung Galaxy S24 Ultra에서 Android 앱 실행, USB/ADB와 SDK/NDK 설치 문제 해결, 실제 검증 결과 문서화.
+- AI 지원: 실행 명령과 문제 해결 절차 안내, 학생이 공유한 터미널 출력 및 실기기 스크린샷을 바탕으로 README 및 검증 문서 정리.
+- 학생 수행: Windows에서 직접 Web 기능을 확인하고 자동 테스트와 Web 빌드를 실행했다. Android Studio 및 SDK 환경을 구성하고 USB 실기기에서 Debug 앱을 실행했으며 주요 화면을 캡처했다.
+- 판단: 실행 성공 및 관찰된 결과만 검증 완료로 기록한다. 자동 테스트는 FakeApi 기반 테스트로 구분하고, Profile 성능 수치, Release 검증, 다인 사용자 테스트 등 추가 증거가 없는 항목은 미검증으로 남긴다.
